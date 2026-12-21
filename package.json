@@ -50,6 +50,6 @@
   "homepage": "https://github.com/cinderblock/ssh-latest-auth-sock#readme",
   "devDependencies": {
     "@types/node": "^22.20.8",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
